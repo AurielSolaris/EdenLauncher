@@ -1,0 +1,9 @@
+Eden is an open-source Android launcher inspired by AOSP Launcher3. Arrange your home screen with adjustable grids, folders, a dock, and pages you can reorder. Pick any page as your home page.
+
+Choose a vertically scrolling or horizontally paged app drawer. Search your apps, rename them, and customize their appearance with icon packs, icon shapes, or individual images.
+
+Add and resize Android widgets, or stack several widgets in the same space and swipe between them. Choose one of eleven built-in live wallpapers, set a picture, or loop a video as your wallpaper.
+
+Enable notification dots and choose from sixteen colors. Simple mode gives you a smaller set of launcher features, and backup and restore lets you keep a copy of your layout and settings.
+
+Eden works offline on Android 10 and later.

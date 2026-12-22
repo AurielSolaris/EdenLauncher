@@ -1,0 +1,4 @@
+- Added optional notification dots with sixteen colors.
+- Improved widget sizing, rounded corners, and support for widgets that cycle through views.
+- Updated live clock icons without redrawing the entire home screen.
+- Switched the interface to Open Sans and the on-device log to JetBrains Mono.

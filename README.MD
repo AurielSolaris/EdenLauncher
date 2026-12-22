@@ -107,11 +107,6 @@ Coming next: a widget picker that previews what it is offering.
 Captured off a real device, themed by an icon pack the phone already had installed. Nothing here is
 a mockup and nothing was retouched.
 
-> The home screen, drawer, drawer search, icon settings and notification dot shots are from 0.7.0.
-> The rest are still from 0.4.0 - the screens have gained things since (widgets, widget stacks,
-> simple mode, page reordering, backup and restore) and lost nothing, so they under-sell rather
-> than mislead.
-
 ### Home screen
 
 <table>
@@ -129,6 +124,13 @@ cross to remove it.</sub></td>
 <td><sub>Pick an icon up and Remove and Uninstall appear at the top. A spare page opens at the end
 while you drag, and is swept away if you do not use it.</sub></td>
 <td><sub>Stack two icons to make a folder, then rename it to whatever you like.</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%"><img src="art/screenshots/23-home-widget.jpg" alt="Home screen with a music widget"></td>
+<td><sub>Widgets sit alongside apps and folders on the home screen.</sub></td>
 </tr>
 </table>
 
@@ -164,76 +166,35 @@ as a palette rather than hidden behind a colour wheel.</sub></td>
 </tr>
 </table>
 
-### Icons
+### Settings
 
 <table>
 <tr>
-<td width="25%"><img src="art/screenshots/09-settings-icons.jpg" alt="Icon pack chooser"></td>
-<td width="25%"><img src="art/screenshots/12-icon-chooser.jpg" alt="Change the icon"></td>
-<td width="25%"><img src="art/screenshots/10-icon-pack-browser.jpg" alt="In-pack icon browser"></td>
-<td width="25%"><img src="art/screenshots/11-icon-pack-search.jpg" alt="Searching the pack"></td>
+<td width="25%"><img src="art/screenshots/13-settings-drawer.jpg" alt="Simple mode and app drawer settings"></td>
+<td width="25%"><img src="art/screenshots/24-settings-search.jpg" alt="Search field and drawer column settings"></td>
+<td width="25%"><img src="art/screenshots/25-settings-home.jpg" alt="Home screen grid and dock settings"></td>
+<td width="25%"><img src="art/screenshots/09-settings-icons.jpg" alt="Icon pack, shape, size, and spacing settings"></td>
 </tr>
 <tr>
+<td><sub>Simple mode, drawer navigation style, and background opacity.</sub></td>
+<td><sub>Search field position, keyboard behaviour, and drawer columns.</sub></td>
+<td><sub>Home screen columns, rows, and dock size.</sub></td>
 <td><sub>Every icon pack you have installed, in one dropdown. None is always the first
 entry.</sub></td>
-<td><sub>Per app: take one from the pack, hand it a picture, or put the original back.</sub></td>
-<td><sub>The whole pack as a grid - useful for the apps a pack has no entry for.</sub></td>
-<td><sub>Search it by name. Typing "phone" narrows a few thousand drawables to the handful you
-meant.</sub></td>
-</tr>
-</table>
-
-### Wallpapers
-
-<table>
-<tr>
-<td width="25%"><img src="art/screenshots/16-wallpapers-live.jpg" alt="Live wallpapers"></td>
-<td width="25%"><img src="art/screenshots/17-wallpapers-live-2.jpg" alt="More live wallpapers"></td>
-<td width="25%"><img src="art/screenshots/18-wallpaper-running.jpg" alt="Phase Beam running"></td>
-<td width="25%"><img src="art/screenshots/19-wallpaper-pictures.jpg" alt="Videos and pictures"></td>
-</tr>
-<tr>
-<td><sub>Eleven wallpapers rewritten from the AOSP originals. Every tile is a real frame rendered
-offscreen, not a running service.</sub></td>
-<td><sub>Fall, Grass, Polar Clock, Walkaround, Music Visualization - the ones Android stopped
-shipping.</sub></td>
-<td><sub>Phase Beam, actually running, before you commit to it.</sub></td>
-<td><sub>Your own video on a loop, or your own picture, alongside whatever other apps
-installed.</sub></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="25%"><img src="art/screenshots/20-wallpaper-crop.jpg" alt="Positioning a wallpaper"></td>
-<td width="25%"><img src="art/screenshots/21-wallpaper-destination.jpg" alt="Where to set it"></td>
-<td width="50%"></td>
-</tr>
-<tr>
-<td><sub>Frame your own picture against the real shape of your screen. The bright area is exactly
-what you will see; drag to move, pinch to zoom.</sub></td>
-<td><sub>Home screen, lock screen, or both - and you can reframe later without hunting for the photo
-again.</sub></td>
-<td></td>
-</tr>
-</table>
-
-### Settings, and the log
-
-<table>
-<tr>
-<td width="25%"><img src="art/screenshots/13-settings-drawer.jpg" alt="Drawer and grid settings"></td>
 <td width="25%"><img src="art/screenshots/14-settings-wallpaper.jpg" alt="Wallpaper settings"></td>
-<td width="25%"><img src="art/screenshots/15-log.jpg" alt="The log"></td>
+<td width="25%"><img src="art/screenshots/26-settings-backup.jpg" alt="Backup, restore, and troubleshooting settings"></td>
+<td width="25%"><img src="art/screenshots/27-about.jpg" alt="About Eden"></td>
 <td width="25%"></td>
 </tr>
 <tr>
-<td><sub>Navigation style, drawer opacity and columns, then the home grid - columns, rows, dock
-size, all with an Auto.</sub></td>
-<td><sub>Wallpaper speed, the two things that could make noise or use the microphone (both off), and
-the way into the log.</sub></td>
-<td><sub>The last 48 hours of what Eden did, readable on the device and shared only if you press
-Share.</sub></td>
+<td><sub>Wallpaper speed, the audio visualiser, and video wallpaper audio.</sub></td>
+<td><sub>Export or restore a backup, or open the on-device log.</sub></td>
+<td><sub>The installed version, credits, and a link to the source.</sub></td>
 <td></td>
 </tr>
 </table>
